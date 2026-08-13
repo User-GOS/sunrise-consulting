@@ -1,0 +1,28 @@
+---
+description: Commit + push automático após qualquer alteração na Sunrise Consulting
+alwaysApply: true
+---
+
+# Commit + push automático — Sunrise Consulting
+
+Após **cada pedido** do usuário que gerar alterações de código, conteúdo, regras ou config neste repositório (`User-GOS/sunrise-consulting`):
+
+1. Fazer **commit + push** automaticamente, **sem pedir confirmação**.
+2. Seguir o protocolo git seguro:
+   - Sem secrets (`.env.local`, tokens, credenciais)
+   - Sem `git config`
+   - Sem force push em `main`
+   - Sem `--no-verify`
+   - Mensagem curta focada no **porquê**
+3. Remote: `origin` → `https://github.com/User-GOS/sunrise-consulting.git`
+4. Se identity do git falhar, usar só env vars da sessão (`GIT_AUTHOR_*` / `GIT_COMMITTER_*`), sem gravar config.
+5. Push: `git push -u origin HEAD` (ou branch atual).
+
+## Quando NÃO commitar
+
+- Só perguntas / leitura sem mudança de arquivos
+- Arquivos com secrets explícitos — avisar e excluir do stage
+
+## Ordem
+
+configurar/codar → testar se couber → `git add` (relevantes) → commit → push → avisar URL do commit/repo em 1 linha.
