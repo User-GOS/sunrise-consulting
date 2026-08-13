@@ -13,4 +13,4 @@ npx serve .
 ## Deploy
 
 - GitHub: [User-GOS/sunrise-consulting](https://github.com/User-GOS/sunrise-consulting)
-- Vercel: publicação automática a partir deste repositório
+- Site: [sunrise-consulting.vercel.app](https://sunrise-consulting.vercel.app)
